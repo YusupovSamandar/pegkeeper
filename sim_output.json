@@ -1,0 +1,93 @@
+[
+  {
+    "epoch": 1,
+    "price": "0.9933",
+    "sUSDSupply": "1000.00",
+    "bondSupply": "0.00",
+    "treasuryBalance": "0.00"
+  },
+  {
+    "epoch": 2,
+    "price": "1.0093",
+    "sUSDSupply": "1000.00",
+    "bondSupply": "0.00",
+    "treasuryBalance": "0.00"
+  },
+  {
+    "epoch": 3,
+    "price": "0.9930",
+    "sUSDSupply": "1000.00",
+    "bondSupply": "0.00",
+    "treasuryBalance": "0.00"
+  },
+  {
+    "epoch": 4,
+    "price": "1.0068",
+    "sUSDSupply": "1000.00",
+    "bondSupply": "0.00",
+    "treasuryBalance": "0.00"
+  },
+  {
+    "epoch": 5,
+    "price": "0.9997",
+    "sUSDSupply": "1000.00",
+    "bondSupply": "0.00",
+    "treasuryBalance": "0.00"
+  },
+  {
+    "epoch": 6,
+    "price": "0.9000",
+    "sUSDSupply": "1000.00",
+    "bondSupply": "0.00",
+    "treasuryBalance": "0.00"
+  },
+  {
+    "epoch": 7,
+    "price": "0.8000",
+    "sUSDSupply": "900.00",
+    "bondSupply": "125.00",
+    "treasuryBalance": "0.00"
+  },
+  {
+    "epoch": 8,
+    "price": "0.8500",
+    "sUSDSupply": "810.00",
+    "bondSupply": "230.88",
+    "treasuryBalance": "0.00"
+  },
+  {
+    "epoch": 9,
+    "price": "0.9500",
+    "sUSDSupply": "810.00",
+    "bondSupply": "230.88",
+    "treasuryBalance": "0.00"
+  },
+  {
+    "epoch": 10,
+    "price": "1.0000",
+    "sUSDSupply": "810.00",
+    "bondSupply": "230.88",
+    "treasuryBalance": "0.00"
+  },
+  {
+    "epoch": 11,
+    "price": "1.0500",
+    "sUSDSupply": "850.50",
+    "bondSupply": "230.88",
+    "treasuryBalance": "40.50"
+  },
+  {
+    "epoch": 12,
+    "price": "1.1000",
+    "sUSDSupply": "893.02",
+    "bondSupply": "230.88",
+    "treasuryBalance": "83.03"
+  },
+  {
+    "epoch": 13,
+    "price": "1.0200",
+    "sUSDSupply": "910.89",
+    "bondSupply": "230.88",
+    "treasuryBalance": "100.89"
+  }
+]
