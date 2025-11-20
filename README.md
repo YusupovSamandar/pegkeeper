@@ -66,6 +66,3 @@ The `sim/sim.ts` script runs two scenarios:
 - **Oracle Risk**: Relies on a single oracle source. In production, use Chainlink or TWAP.
 - **Death Spiral**: If confidence is lost, bonds may never be redeemed.
 - **Seigniorage**: Currently mints to the owner/treasury. In a full system, this would go to Share holders in a Boardroom.
-
-## License
-MIT
